@@ -25,7 +25,7 @@
 
     <com.sakura.settings.preferences.SecureSettingSwitchPreference
         android:key="doze_always_on"
-        android:title="@string/doze_always_on_title"
+        android:title="@string/doze_always_on_title2"
         android:summary="@string/doze_always_on_summary" />
 
     <Preference
